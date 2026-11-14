@@ -6,11 +6,11 @@ function Auth() {
         <>
             <div>Auth</div>
             <div>
-                <ul>
-                    <li><Link to="login">Login</Link></li>
-                    <li><Link to="logout">Logout</Link></li>
-                    <li><Link to="register">Register</Link></li>
-                </ul>
+                <nav>
+                    <Link to="login">Login</Link>
+                    <Link to="logout">Logout</Link>
+                    <Link to="register">Register</Link>
+                </nav>
             </div>
         </>
     );

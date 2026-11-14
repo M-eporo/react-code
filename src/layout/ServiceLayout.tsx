@@ -1,8 +1,12 @@
 import React from 'react'
+import { Outlet } from 'react-router'
 
 function ServiceLayout() {
       return (
-            <div>Service Layout</div>
+            <div>
+                  <p>Service Layout</p>
+                  <Outlet/>
+            </div>
       )
   }
 

@@ -11,6 +11,10 @@ import Auth from './page/Auth';
 import AuthLayout from './layout/AuthLayout';
 import ServiceLayout from './layout/ServiceLayout';
 import NotFound from './page/NotFound';
+import User from './page/User';
+import UserLayout from './layout/UserLayout';
+import ServiceDetail from './page/ServiceDetail';
+import UserDetail from './page/UserDetail';
 
 function App() {
 
@@ -23,6 +27,7 @@ function App() {
                     <Route index element={<Service/>}/>
                     <Route path="food" element={<Food />} />
                     <Route path="nursing" element={<Nursing />} />
+                    <Route path=":serviceId/:productId" element={<ServiceDetail/>}/>
                 </Route>
             </Route>
             <Route path="auth" element={<AuthLayout/>}>
@@ -30,6 +35,11 @@ function App() {
                 <Route path="login" element={<Login/>}/>
                 <Route path="logout" element={<Logout/>}/>
                 <Route path="register" element={<Register/>}/>
+            </Route>
+            <Route path="user" element={<UserLayout/>}>
+                <Route index element={<User/>}/>
+                <Route path="userDetail/:userId" element={<UserDetail/>}/>
+
             </Route>
             <Route path="/*" element={<NotFound/>}/>
         </Routes>
